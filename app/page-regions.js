@@ -51,12 +51,12 @@ export default function viewRegions() {
       <td class="num" data-v="${p.hdi}">${fmt(p.hdi, 2)}</td></tr>`;
   }).join('');
   return `${pageHead('Regions — all 38 provinces', 'Every province, mapped and tabulated — population from the 2020 Census (BPS), area in km², HDI 2024 (BPS). Click a tile to find a province in the table; click a column heading to sort.')}
-  <section class="card tight">
+  <section class="card tight mapcard">
     <div class="card-head"><h2>Indonesia, tile by tile</h2><span class="tag">Tile map · HDI 2024</span></div>
     ${tileMap()}
     ${sourceLine('Each tile is one province, placed where it sits on the map and coloured by its HDI, 2024 (BPS). Click a tile to find its row in the table below.')}
   </section>
-  <section class="card">
+  <section class="card provcard">
     <div class="card-head"><h2>Provinces</h2>
       <label class="search">Search <input id="prov-search" type="search" placeholder="e.g. Java, Papua…" aria-label="Search provinces"></label></div>
     <div class="table-wrap"><table class="facts sortable" id="prov-table">

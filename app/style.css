@@ -150,19 +150,27 @@ table.facts { width: 100%; border-collapse: collapse; font-size: 14.5px; }
 .kpi-delta { margin: 3px 0 0; font-size: 12.5px; font-weight: 600; color: var(--teal); }
 
 /* Tile map (Regions) */
-.tilemap { display: grid; grid-template-columns: repeat(16, 1fr); gap: 3px; margin: 4px auto 0; max-width: 760px; }
+.tilemap { display: grid; grid-template-columns: repeat(16, 1fr); gap: 2px; margin: 0 auto; max-width: 524px; }
 .tile {
-  aspect-ratio: 1 / 1; border: 0; border-radius: 6px; padding: 0;
+  aspect-ratio: 3 / 2; border: 0; border-radius: 6px; padding: 0;
   font: inherit; font-size: 11px; font-weight: 800; letter-spacing: 0.02em;
   display: flex; align-items: center; justify-content: center; cursor: pointer;
 }
 .tile:hover { outline: 2px solid var(--ink); outline-offset: 1px; }
 .tile:focus-visible { outline: 2px solid var(--amber); outline-offset: 1px; }
-.map-legend { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+.map-legend { display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin-top: 6px; font-size: 12.5px; color: var(--muted); }
 .map-legend-label { font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; font-size: 12px; color: var(--ink); }
 .map-chip { display: inline-flex; align-items: center; gap: 6px; }
-.map-key { margin: 8px 0 0; font-size: 10px; line-height: 1.4; color: var(--muted); }
+.map-key { margin: 4px 0 0; font-size: 9px; line-height: 1.3; color: var(--muted); }
 .map-key b { color: var(--ink); }
+
+/* Regions frame fit: the map card and the province table it filters share
+   the first screen, so both cards run tighter than the site default. */
+.card.mapcard { padding-top: 8px; padding-bottom: 6px; margin-bottom: 12px; }
+.mapcard .card-head h2 { margin-bottom: 6px; }
+.mapcard .src { margin-top: 8px; }
+.card.provcard { padding-top: 12px; }
+#prov-table th, #prov-table td { padding-top: 6px; padding-bottom: 6px; }
 
 /* Footer */
 .site-foot { border-top: 1px solid var(--line); padding: 22px 0 30px; font-size: 13.5px; color: var(--muted); }
